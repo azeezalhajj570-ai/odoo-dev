@@ -1,0 +1,10 @@
+<odoo>
+    <menuitem id="menu_telegram_bot_root" name="Telegram Bot Builder" sequence="10" web_icon="telegram_bot_builder,static/description/icon.png"/>
+    <menuitem id="menu_telegram_bot_main" parent="menu_telegram_bot_root" action="action_telegram_bot" sequence="1"/>
+    
+    <menuitem id="menu_telegram_flow" parent="menu_telegram_bot_root" action="action_telegram_flow" sequence="2"/>
+    
+    <menuitem id="menu_telegram_monetization" parent="menu_telegram_bot_root" name="Monetization" sequence="20"/>
+    <menuitem id="menu_telegram_plan" parent="menu_telegram_monetization" action="action_telegram_plan" sequence="1"/>
+    <menuitem id="menu_telegram_subscription" parent="menu_telegram_monetization" action="action_telegram_subscription" sequence="2"/>
+</odoo>

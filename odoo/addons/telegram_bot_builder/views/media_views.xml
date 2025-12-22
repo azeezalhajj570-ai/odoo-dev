@@ -1,0 +1,16 @@
+<odoo>
+    <record id="view_telegram_flow_media_form" model="ir.ui.view">
+        <field name="name">telegram.flow.media.form</field>
+        <field name="model">telegram.flow.media</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="media_type"/>
+                    <field name="file_url"/>
+                    <field name="caption"/>
+                    <field name="next_node_id"/>
+                </group>
+            </form>
+        </field>
+    </record>
+</odoo>

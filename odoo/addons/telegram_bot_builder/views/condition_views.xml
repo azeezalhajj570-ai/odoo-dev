@@ -1,0 +1,21 @@
+<odoo>
+    <!-- Shared file for smaller models to save files -->
+    <record id="view_telegram_flow_condition_form" model="ir.ui.view">
+        <field name="name">telegram.flow.condition.form</field>
+        <field name="model">telegram.flow.condition</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="name"/>
+                    <field name="variable"/>
+                    <field name="operator"/>
+                    <field name="value" invisible="operator == 'exists'"/>
+                </group>
+                <group string="Branching">
+                    <field name="true_node_id"/>
+                    <field name="false_node_id"/>
+                </group>
+            </form>
+        </field>
+    </record>
+</odoo>

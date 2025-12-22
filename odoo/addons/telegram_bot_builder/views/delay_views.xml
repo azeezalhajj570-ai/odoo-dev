@@ -1,0 +1,15 @@
+<odoo>
+    <record id="view_telegram_flow_delay_form" model="ir.ui.view">
+        <field name="name">telegram.flow.delay.form</field>
+        <field name="model">telegram.flow.delay</field>
+        <field name="arch" type="xml">
+            <form>
+                <group>
+                    <field name="name"/>
+                    <field name="delay_seconds"/>
+                    <field name="next_node_id"/>
+                </group>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,59 @@
+<odoo>
+    <record id="view_telegram_flow_node_form" model="ir.ui.view">
+        <field name="name">telegram.flow.node.form</field>
+        <field name="model">telegram.flow.node</field>
+        <field name="arch" type="xml">
+            <form>
+                <sheet>
+                    <group>
+                        <field name="name"/>
+                        <field name="flow_id"/>
+                        <field name="node_type"/>
+                    </group>
+                    
+                    <notebook>
+                        <!-- MESSAGE TYPE -->
+                        <page string="Message Config" invisible="node_type != 'message'">
+                            <field name="message" placeholder="Enter message text..."/>
+                            <field name="button_ids">
+                                <list editable="bottom">
+                                    <field name="label"/>
+                                    <field name="callback_data" readonly="1"/>
+                                    <field name="next_node_id"/>
+                                </list>
+                            </field>
+                        </page>
+
+                        <!-- CONDITION TYPE -->
+                        <page string="Condition Logic" invisible="node_type != 'condition'">
+                            <group>
+                                <field name="condition_id" context="{'default_name': name + ' Condition'}"/>
+                            </group>
+                        </page>
+
+                        <!-- LOGIC VAR TYPE -->
+                        <page string="Variable Logic" invisible="node_type != 'variable'">
+                            <group>
+                                <field name="variable_id" context="{'default_name': name + ' Variable'}"/>
+                            </group>
+                        </page>
+
+                        <!-- MEDIA TYPE -->
+                        <page string="Media Config" invisible="node_type != 'media'">
+                            <group>
+                                <field name="media_id" context="{'default_name': name + ' Media'}"/>
+                            </group>
+                        </page>
+
+                        <!-- DELAY TYPE -->
+                        <page string="Delay Config" invisible="node_type != 'delay'">
+                            <group>
+                                <field name="delay_id" context="{'default_name': name + ' Delay'}"/>
+                            </group>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

@@ -1,0 +1,13 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_telegram_bot,telegram.bot,model_telegram_bot,,1,1,1,1
+access_telegram_command,telegram.command,model_telegram_command,,1,1,1,1
+access_telegram_flow,telegram.flow,model_telegram_flow,,1,1,1,1
+access_telegram_flow_node,telegram.flow.node,model_telegram_flow_node,,1,1,1,1
+access_telegram_flow_button,telegram.flow.button,model_telegram_flow_button,,1,1,1,1
+access_telegram_user_state,telegram.user.state,model_telegram_user_state,,1,1,1,1
+access_telegram_flow_condition,telegram.flow.condition,model_telegram_flow_condition,,1,1,1,1
+access_telegram_flow_delay,telegram.flow.delay,model_telegram_flow_delay,,1,1,1,1
+access_telegram_flow_variable,telegram.flow.variable,model_telegram_flow_variable,,1,1,1,1
+access_telegram_flow_media,telegram.flow.media,model_telegram_flow_media,,1,1,1,1
+access_telegram_plan,telegram.plan,model_telegram_plan,,1,1,1,1
+access_telegram_subscription,telegram.subscription,model_telegram_subscription,,1,1,1,1

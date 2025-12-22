@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<templates xml:space="preserve">
+    <t t-name="telegram_bot_builder.FlowCanvas">
+        <div class="o_telegram_flow_canvas" style="background: #f0f0f0; border: 1px solid #ccc; height: 500px; position: relative;">
+            <t t-if="state.loading">
+                <div class="p-3">Loading Flow...</div>
+            </t>
+            <t t-else="">
+                <t t-foreach="state.nodes" t-as="node" t-key="node.id">
+                    <div class="o_flow_node" t-att-style="'position: absolute; left: ' + (Math.random() * 400) + 'px; top: ' + (Math.random() * 400) + 'px; background: white; border: 1px solid black; padding: 10px; width: 150px;'">
+                        <strong><t t-esc="node.name"/></strong><br/>
+                        <span class="badge text-bg-primary"><t t-esc="node.node_type"/></span>
+                    </div>
+                </t>
+            </t>
+        </div>
+    </t>
+</templates>

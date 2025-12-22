@@ -1,0 +1,39 @@
+<odoo>
+    <record id="view_telegram_plan_list" model="ir.ui.view">
+        <field name="name">telegram.plan.list</field>
+        <field name="model">telegram.plan</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="name"/>
+                <field name="price"/>
+                <field name="max_bots"/>
+                <field name="max_users"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_telegram_plan" model="ir.actions.act_window">
+        <field name="name">Plans</field>
+        <field name="res_model">telegram.plan</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+    <record id="view_telegram_subscription_list" model="ir.ui.view">
+        <field name="name">telegram.subscription.list</field>
+        <field name="model">telegram.subscription</field>
+        <field name="arch" type="xml">
+            <list editable="bottom">
+                <field name="user_id"/>
+                <field name="plan_id"/>
+                <field name="active"/>
+            </list>
+        </field>
+    </record>
+
+    <record id="action_telegram_subscription" model="ir.actions.act_window">
+        <field name="name">Subscriptions</field>
+        <field name="res_model">telegram.subscription</field>
+        <field name="view_mode">list,form</field>
+    </record>
+
+</odoo>
